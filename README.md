@@ -65,7 +65,7 @@ However, a sequential palette would show only the magnitude of change instead of
 ## Bonus: Dorling cartogram
 ![Figure 4](bonus/fig4_bonus_dorling.svg)  
 
-- :x: The cartogram resizes each country's geographical area according to its population, while its color represents its solar electricity share.  
-- :x: A population cartogram changes the size of countries according to their population rather than their geographical area.
-- :x: Countries with larger populations become visually larger, while less populated countries shrink. This allows the map to show both population size and solar energy performance.
-- :x: It also makes densely populated countries more visually prominent than they would appear on a conventional geographical map.    
+- :white_check_mark: The cartogram resizes each country's geographical area according to its population, while its color represents its solar electricity share.  
+- :white_check_mark: A population cartogram changes the size of countries according to their population rather than their geographical area.
+- :white_check_mark: Countries with larger populations become visually larger, while less populated countries shrink. This allows the map to show both population size and solar energy performance.
+- :white_check_mark: It also makes densely populated countries more visually prominent than they would appear on a conventional geographical map.    
