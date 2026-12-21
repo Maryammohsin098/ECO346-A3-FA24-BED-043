@@ -6,7 +6,6 @@ N = 43, so k = ((43 - 1) mod 217) + 1 = 43. Focus country: **Comoros (COM)**, th
 Language: Python. Data are read directly from the course repository.
 
 ## 1. Joining data to a world map
-Report: countries remaining after removing aggregates; map units receiving a value under ISO_A3, ISO_A3_EH, ADM0_A3; best key; the two anti-joins; focus country value and map unit.
 
 ![Figure 1](figures/Q1_solar_2023_equal_earth.png)  
 | Join key | Matched map units |
@@ -66,5 +65,7 @@ However, a sequential palette would show only the magnitude of change instead of
 ## Bonus: Dorling cartogram
 ![Figure 4](bonus/fig4_bonus_dorling.svg)  
 
-The cartogram resizes each country's geographical area according to its population, while its color represents its solar electricity share.
-A population cartogram changes the size of countries according to their population rather than their geographical area. Countries with larger populations become visually larger, while less populated countries shrink. This allows the map to show both population size and solar energy performance. It also makes densely populated countries more visually prominent than they would appear on a conventional geographical map.  
+- :x: The cartogram resizes each country's geographical area according to its population, while its color represents its solar electricity share.  
+- :x: A population cartogram changes the size of countries according to their population rather than their geographical area.
+- :x: Countries with larger populations become visually larger, while less populated countries shrink. This allows the map to show both population size and solar energy performance.
+- :x: It also makes densely populated countries more visually prominent than they would appear on a conventional geographical map.    
