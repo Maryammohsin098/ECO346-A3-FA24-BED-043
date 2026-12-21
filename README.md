@@ -1,4 +1,4 @@
-# ECO346 Assignment 3 (Fall 2026), FA24-BED-043
+# ECO346-A3-FA24-BED-043
 Name: Maryam Mohsin
 Roll No: FA24-BED-043  
 
@@ -10,7 +10,7 @@ Report: countries remaining after removing aggregates; map units receiving a val
 
 ![Figure 1](figures/Q1_solar_2023_equal_earth.png)  
 | Join key | Matched map units |
-| :--- | :--- |
+| :--- | :---: |
 | ISO_A3|	167 |
 |ISO_A3_EH | 169 |
 | ADM0_A3 |	167 |  
@@ -42,7 +42,7 @@ Web Mercator exaggerates the size of regions located farther from the equator. T
 ## 3. Mapping change
 ![Figure 3](figures/Q3_solar_share_change.png)  
 
-**Largest increase: `Palestine (PSE)`**  
+**Largest increase: `Palestine`**  
 
 |Year|	Solar share|
 | :--- | :--- |
